@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Uniformes esportivos personalizados em Taboão da Serra. Comece seu orçamento com a DpSports pelo WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>DpSports | Uniformes personalizados</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/barlow-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="signature" href="#topo" aria-label="DpSports, início">Dp<span>Sports</span></a>
+      <nav aria-label="Menu principal">
+        <a href="#modelos">Modelos</a>
+        <a class="location-link" href="#localizacao">Localização</a>
+        <a class="nav-quote" href="#orcamento">Orçamento</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap opening">
+        <div class="intro">
+          <p class="eyebrow hero-kicker"><span class="slashes" aria-hidden="true"></span> Confecção esportiva · Taboão da Serra</p>
+          <h1 id="titulo">Uniformes <span>personalizados</span> para seu time</h1>
+          <p class="intro-copy">Envie a quantidade de peças, sua cidade e a data em que precisa para começar o orçamento com a DpSports.</p>
+          <div class="actions">
+            <a class="button primary" href="#orcamento">Pedir orçamento</a>
+            <a class="button outline" href="#modelos">Ver modelos</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/uniforme.webp" width="1200" height="800" alt="Conjunto de futebol com camisa e short em azul-marinho e laranja queimado" fetchpriority="high">
+          <figcaption>Modelo ilustrativo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="showcase wrap" id="modelos" aria-labelledby="modelos-titulo">
+      <div class="showcase-heading" data-reveal>
+        <h2 id="modelos-titulo">Uniformes<br> de futebol</h2>
+        <p>O mesmo conjunto em três vistas. Toque nas imagens para ampliar.</p>
+      </div>
+      <!-- Troque os arquivos e as legendas quando houver imagens autorizadas da marca. -->
+      <div class="gallery">
+        <figure class="product-view" data-reveal>
+          <a class="artwork" href="assets/modelo-frente.webp" data-artwork aria-label="Ampliar vista de frente do modelo ilustrativo">
+            <img src="assets/modelo-frente.webp" width="510" height="670" loading="lazy" decoding="async" alt="Frente da camisa azul-marinho com faixa diagonal laranja">
+          </a>
+          <figcaption><strong>Frente</strong><span>Modelo ilustrativo</span></figcaption>
+        </figure>
+        <figure class="product-view" data-reveal>
+          <a class="artwork" href="assets/modelo-costas.webp" data-artwork aria-label="Ampliar vista de costas do modelo ilustrativo">
+            <img src="assets/modelo-costas.webp" width="510" height="670" loading="lazy" decoding="async" alt="Costas da camisa azul-marinho com detalhes laranja nas laterais">
+          </a>
+          <figcaption><strong>Costas</strong><span>Modelo ilustrativo</span></figcaption>
+        </figure>
+        <figure class="product-view closeup" data-reveal>
+          <a class="artwork" href="assets/modelo-detalhe.webp" data-artwork aria-label="Ampliar detalhe da manga do modelo ilustrativo">
+            <img src="assets/modelo-detalhe.webp" width="510" height="670" loading="lazy" decoding="async" alt="Detalhe ilustrativo da costura e do tecido no punho laranja da manga">
+          </a>
+          <figcaption><strong>Detalhe da manga</strong><span>Modelo ilustrativo</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <dialog class="art-dialog" aria-labelledby="art-title">
+      <header><p id="art-title"></p><button type="button" class="art-close">Fechar</button></header>
+      <img alt="">
+    </dialog>
+
+    <section class="quote" id="orcamento" aria-labelledby="orcamento-titulo">
+      <div class="wrap quote-inner">
+        <div class="quote-copy" data-reveal>
+          <h2 id="orcamento-titulo">Peça seu<br> orçamento</h2>
+          <p>Informe os dados do pedido. O prazo será combinado com a equipe da DpSports.</p>
+          <a class="direct" href="https://wa.me/5511987052833" target="_blank" rel="noopener noreferrer">Falar direto no WhatsApp</a>
+        </div>
+        <form class="quote-form" aria-labelledby="orcamento-titulo" data-reveal>
+          <div class="fields">
+            <div class="field">
+              <label for="modalidade">Modalidade</label>
+              <input id="modalidade" name="modalidade" required maxlength="80" placeholder="Ex.: futebol" pattern=".*\S.*">
+            </div>
+            <div class="field">
+              <label for="quantidade">Quantidade aproximada</label>
+              <input id="quantidade" name="quantidade" type="number" inputmode="numeric" min="1" step="1" placeholder="Ex.: 20 peças" required>
+            </div>
+            <div class="field">
+              <label for="cidade">Cidade/UF</label>
+              <input id="cidade" name="cidade" required maxlength="100" placeholder="Ex.: Taboão da Serra/SP" pattern=".*\S.*">
+            </div>
+            <div class="field">
+              <label for="data">Data desejada</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+            <div class="field full">
+              <label for="observacao">Observação <span class="optional">(opcional)</span></label>
+              <textarea id="observacao" name="observacao" rows="3" maxlength="500" placeholder="Algo mais sobre o pedido?"></textarea>
+            </div>
+          </div>
+          <button class="button primary" type="submit" disabled>Continuar no WhatsApp</button>
+          <p class="form-note">Você revisa e envia a mensagem no WhatsApp.</p>
+          <noscript><p class="form-note">Ative o JavaScript para usar o formulário ou abra o WhatsApp pelo link de atendimento.</p></noscript>
+        </form>
+      </div>
+    </section>
+    <section class="location wrap" id="localizacao" aria-labelledby="localizacao-titulo">
+      <div data-reveal>
+        <p class="eyebrow">Confecção em SP</p>
+        <h2 id="localizacao-titulo">Taboão da Serra</h2>
+      </div>
+      <div class="address" data-reveal>
+        <address>Av. Caetano Barrella, 196<br>Jardim da Glória, Taboão da Serra–SP<br>CEP 06763-460</address>
+        <div class="map-actions">
+          <a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Caetano%20Barrella%2C%20196%2C%20Jardim%20da%20Gl%C3%B3ria%2C%20Tabo%C3%A3o%20da%20Serra%20-%20SP%2C%2006763-460" target="_blank" rel="noopener noreferrer">Traçar rota</a>
+          <a class="map-link" href="https://www.google.com/maps/?cid=16059345885636154584" target="_blank" rel="noopener noreferrer">Ver no Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="signature" href="#topo" aria-label="DpSports, voltar ao início">Dp<span>Sports</span></a>
+    <a class="footer-contact" href="https://wa.me/5511987052833" target="_blank" rel="noopener noreferrer">(11) 98705-2833</a>
+  </footer>
+</body>
+</html>
